@@ -325,3 +325,4 @@ body > section.bundle-section { background:linear-gradient(180deg,#F4F2FD 0%,#ff
 .app-photo { position:absolute; inset:0; z-index:1; background-size:cover; background-position:center; }
 .app-card::after { z-index:1; }
 .app-card { flex-basis:min(420px,86%); height:660px; }
+.app-card { flex-basis:min(440px,86%); height:580px; }
