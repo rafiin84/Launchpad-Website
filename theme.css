@@ -317,3 +317,4 @@ body > section.bundle-section { background:linear-gradient(180deg,#F4F2FD 0%,#ff
 .app-copy h3 { font-size:28px; margin:0 0 8px; color:#fff; }
 .app-copy p { margin:0; font-size:15px; line-height:1.55; color:rgba(255,255,255,.85); }
 @media (max-width:700px){ .apps-head { flex-direction:column; align-items:flex-start; } .app-card { height:560px; } }
+.app-phone.wide { width:90%; top:70px; border-width:4px; border-radius:12px; }
