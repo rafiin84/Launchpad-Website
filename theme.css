@@ -302,3 +302,18 @@ body > section.bundle-section { background:linear-gradient(180deg,#F4F2FD 0%,#ff
 .fx-date b { display:block; font-size:17px; line-height:1; } .fx-date small { font-size:10px; font-weight:700; text-transform:uppercase; }
 .fx-prog { height:6px; background:#EEE; border-radius:99px; overflow:hidden; margin-top:6px; } .fx-prog i { display:block; height:100%; background:#22C55E; }
 @media (max-width:640px){ .fx-kpis { grid-template-columns:1fr 1fr; } .fx-two { grid-template-columns:1fr; } .fx-chat { grid-template-columns:1fr; } .fx-vis { border-left:0; padding-left:0; } }
+
+/* Customise application */
+.apps-head { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:36px; }
+.apps-head .section-header { max-width:720px; }
+.apps-nav { display:flex; gap:10px; flex-shrink:0; }
+.apps-track { display:flex; gap:24px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding:4px 2px 12px; }
+.apps-track::-webkit-scrollbar { display:none; }
+.app-card { position:relative; flex:0 0 min(440px,86%); height:620px; border-radius:22px; overflow:hidden; scroll-snap-align:start; background:radial-gradient(120% 80% at 70% 0%,#4a3b9a 0%,#1d1840 55%,#0e0c22 100%); box-shadow:0 24px 50px -28px rgba(30,27,75,.55); }
+.app-phone { position:absolute; left:50%; top:34px; width:56%; transform:translateX(-50%); border-radius:26px; overflow:hidden; border:5px solid #0b0b0f; box-shadow:0 24px 50px -16px rgba(0,0,0,.6); }
+.app-phone img { display:block; width:100%; height:auto; }
+.app-card::after { content:""; position:absolute; inset:auto 0 0 0; height:58%; background:linear-gradient(to top,#0b0a1c 20%,rgba(11,10,28,.85) 55%,transparent); }
+.app-copy { position:absolute; left:28px; right:28px; bottom:28px; z-index:2; color:#fff; }
+.app-copy h3 { font-size:28px; margin:0 0 8px; color:#fff; }
+.app-copy p { margin:0; font-size:15px; line-height:1.55; color:rgba(255,255,255,.85); }
+@media (max-width:700px){ .apps-head { flex-direction:column; align-items:flex-start; } .app-card { height:560px; } }

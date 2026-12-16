@@ -196,6 +196,15 @@
     });
   });
 
+  // ── Customise application carousel ─────────────────────────
+  (function () {
+    const track = document.getElementById('apps-track');
+    if (!track) return;
+    const step = () => { const c = track.querySelector('.app-card'); return c ? c.offsetWidth + 24 : 300; };
+    document.getElementById('apps-prev').addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+    document.getElementById('apps-next').addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  })();
+
   // ── Bundle carousel ────────────────────────────────────────
   (function () {
     const track = document.getElementById('bundle-track');
